@@ -1,5 +1,28 @@
 [
   {
+    "id": "2126394955593912551",
+    "tweet_url": "https://x.com/itssotsot/status/2126394955593912551",
+    "author": "@itssotsot",
+    "category": "game_physics",
+    "category_name": "🎮 网页小游戏与物理模拟",
+    "title": "3.2万块多米诺骨牌",
+    "summary": "Fable 5.5 生成 32,222 块多米诺骨牌，运行超1小时，效果很解压。",
+    "title_en": "32,222 Dominoes by Fable 5.5",
+    "summary_en": "Fable 5.5 generated 32,222 dominoes that ran for over an hour, producing a highly satisfying visual result.",
+    "prompt": "未公开",
+    "tech_stack": [],
+    "demo_url": "",
+    "verification": "实测验证",
+    "preview_webp": "assets/previews/2126394955593912551.webp",
+    "video_url": "",
+    "duration_sec": 64.1,
+    "work_time": "",
+    "cost_usd": "",
+    "highlights": [],
+    "created_at": "2026-11-27",
+    "prompt_source": ""
+  },
+  {
     "id": "2125317347376550373",
     "tweet_url": "https://x.com/sas1kkk/status/2125317347376550373",
     "author": "@sas1kkk",
