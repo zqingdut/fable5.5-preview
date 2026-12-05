@@ -1,5 +1,28 @@
 [
   {
+    "id": "2128582200060957037",
+    "tweet_url": "https://x.com/Flinzu/status/2128582200060957037",
+    "author": "@Flinzu",
+    "category": "game_physics",
+    "category_name": "🎮 网页小游戏与物理模拟",
+    "title": "公鸡沙漠农场跑酷",
+    "summary": "同一 Prompt 生成两种 3D 沙漠农场跑酷场景，Fable 5.5 色彩更浓、羽毛飞散更完整。",
+    "title_en": "Rooster Desert Farm Runner Showdown",
+    "summary_en": "Same prompt, two 3D rooster desert-farm obstacle runs; Fable 5.5 adds richer sunset colors and feathers on crash.",
+    "prompt": "a rooster sprints through a desert farm, jumps over hay bales and logs, then crashes into a stack of crates at the end.",
+    "tech_stack": [],
+    "demo_url": "",
+    "verification": "实测验证",
+    "preview_webp": "assets/previews/2128582200060957037.webp",
+    "video_url": "",
+    "duration_sec": 20,
+    "work_time": "",
+    "cost_usd": "",
+    "highlights": [],
+    "created_at": "2026-12-03",
+    "prompt_source": "main"
+  },
+  {
     "id": "2126394955593912551",
     "tweet_url": "https://x.com/itssotsot/status/2126394955593912551",
     "author": "@itssotsot",

@@ -13,6 +13,7 @@ An index of single-prompt animation, 3D and interactive tests of **Claude Fable 
 
 | Preview | Part | Title | Author | Time | Cost | Length | Date | Post |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| <img src="assets/previews/2128582200060957037.webp" width="160" /> | — | Rooster Desert Farm Runner Showdown | @Flinzu | — | — | 20s | 2026-12-03 | [Link](https://x.com/Flinzu/status/2128582200060957037) |
 | <img src="assets/previews/2126394955593912551.webp" width="160" /> | — | 32,222 Dominoes by Fable 5.5 | @itssotsot | — | — | 64.1s | 2026-11-27 | [Link](https://x.com/itssotsot/status/2126394955593912551) |
 | <img src="assets/previews/2125317347376550373.webp" width="160" /> | — | Jellyfish Woven from Thousands of Threads | @sas1kkk | — | — | 25.133s | 2026-11-24 | [Link](https://x.com/sas1kkk/status/2125317347376550373) |
 |  | — | Pandas in Rainy Bamboo Forest SVG | @legit_api | — | — | — | 2026-11-24 | [Link](https://x.com/legit_api/status/2125215156380557656) |
@@ -196,6 +197,7 @@ An index of single-prompt animation, 3D and interactive tests of **Claude Fable 
 
 | Preview | Case & Summary | Stack & Status | Prompt / Links |
 | :--- | :--- | :--- | :--- |
+| <img src="assets/previews/2128582200060957037.webp" width="220" /> | **Rooster Desert Farm Runner Showdown**<br/>Same prompt, two 3D rooster desert-farm obstacle runs; Fable 5.5 adds richer sunset colors and feathers on crash.<br/>*By @Flinzu (2026-12-03)* | 🏷️ 实测验证 | [🔗 Original post](https://x.com/Flinzu/status/2128582200060957037)<br/><details><summary>View Prompt</summary><pre>a rooster sprints through a desert farm, jumps over hay bales and logs, then crashes into a stack of crates at the end.</pre></details> |
 | <img src="assets/previews/2126394955593912551.webp" width="220" /> | **32,222 Dominoes by Fable 5.5**<br/>Fable 5.5 generated 32,222 dominoes that ran for over an hour, producing a highly satisfying visual result.<br/>*By @itssotsot (2026-11-27)* | 🏷️ 实测验证 | [🔗 Original post](https://x.com/itssotsot/status/2126394955593912551)<br/><details><summary>View Prompt</summary><pre>未公开</pre></details> |
 | <img src="assets/previews/2119859309698003069.webp" width="220" /> | **AI-Built Backrooms: No Exit**<br/>A hands-free voice-built Backrooms game made with Fable 5.5 in 2h10m; infinite rooms, tapes, and VHS-style scares.<br/>*By @0xRhinoX (2026-11-09)* | 🏷️ 实测验证 | [🔗 Original post](https://x.com/0xRhinoX/status/2119859309698003069) / [🕹️ Live demo](https://t.co/okDbokbSZR)<br/><details><summary>View Prompt</summary><pre>未公开</pre></details> |
 | <img src="assets/previews/2119861870588989676.webp" width="220" /> | **CRT TV Smash Physics Test**<br/>Same prompt generates a smashable old CRT TV; Fable 5.5 wins on fragment physics and flying pieces.<br/>*By @dromexa (2026-11-09)* | 🏷️ 实测验证 | [🔗 Original post](https://x.com/dromexa/status/2119861870588989676)<br/><details><summary>View Prompt</summary><pre>an old CRT TV you can smash with a hammer.</pre></details> |

@@ -13,6 +13,7 @@
 
 | 预览 | Part | 标题 | 作者 | 耗时 | 成本 | 时长 | 日期 | 原帖 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| <img src="assets/previews/2128582200060957037.webp" width="160" /> | — | 公鸡沙漠农场跑酷 | @Flinzu | — | — | 20s | 2026-12-03 | [链接](https://x.com/Flinzu/status/2128582200060957037) |
 | <img src="assets/previews/2126394955593912551.webp" width="160" /> | — | 3.2万块多米诺骨牌 | @itssotsot | — | — | 64.1s | 2026-11-27 | [链接](https://x.com/itssotsot/status/2126394955593912551) |
 | <img src="assets/previews/2125317347376550373.webp" width="160" /> | — | 5分钟编织千丝水母 | @sas1kkk | — | — | 25.133s | 2026-11-24 | [链接](https://x.com/sas1kkk/status/2125317347376550373) |
 |  | — | 雨林熊猫 SVG 对比 | @legit_api | — | — | — | 2026-11-24 | [链接](https://x.com/legit_api/status/2125215156380557656) |
@@ -196,6 +197,7 @@
 
 | 预览 | 案例名称与摘要 | 技术栈 & 状态 | 原始 Prompt / 链接 |
 | :--- | :--- | :--- | :--- |
+| <img src="assets/previews/2128582200060957037.webp" width="220" /> | **公鸡沙漠农场跑酷**<br/>同一 Prompt 生成两种 3D 沙漠农场跑酷场景，Fable 5.5 色彩更浓、羽毛飞散更完整。<br/>*By @Flinzu (2026-12-03)* | 🏷️ 实测验证 | [🔗 原推文](https://x.com/Flinzu/status/2128582200060957037)<br/><details><summary>查看 Prompt</summary><pre>a rooster sprints through a desert farm, jumps over hay bales and logs, then crashes into a stack of crates at the end.</pre></details> |
 | <img src="assets/previews/2126394955593912551.webp" width="220" /> | **3.2万块多米诺骨牌**<br/>Fable 5.5 生成 32,222 块多米诺骨牌，运行超1小时，效果很解压。<br/>*By @itssotsot (2026-11-27)* | 🏷️ 实测验证 | [🔗 原推文](https://x.com/itssotsot/status/2126394955593912551)<br/><details><summary>查看 Prompt</summary><pre>未公开</pre></details> |
 | <img src="assets/previews/2119859309698003069.webp" width="220" /> | **语音造后室游戏**<br/>作者用语音指挥 Fable 5.5 两小时做出可玩后室游戏，含无限房间与 VHS 音效<br/>*By @0xRhinoX (2026-11-09)* | 🏷️ 实测验证 | [🔗 原推文](https://x.com/0xRhinoX/status/2119859309698003069) / [🕹️ 在线试玩](https://t.co/okDbokbSZR)<br/><details><summary>查看 Prompt</summary><pre>未公开</pre></details> |
 | <img src="assets/previews/2119861870588989676.webp" width="220" /> | **旧CRT电视锤击物理测试**<br/>同一提示生成可锤击碎裂的旧CRT电视，碎片飞散物理效果优于Gemini。<br/>*By @dromexa (2026-11-09)* | 🏷️ 实测验证 | [🔗 原推文](https://x.com/dromexa/status/2119861870588989676)<br/><details><summary>查看 Prompt</summary><pre>an old CRT TV you can smash with a hammer.</pre></details> |
