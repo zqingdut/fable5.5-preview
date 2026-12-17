@@ -1,5 +1,28 @@
 [
   {
+    "id": "2133025485601026403",
+    "tweet_url": "https://x.com/aura_uniiiii/status/2133025485601026403",
+    "author": "@aura_uniiiii",
+    "category": "video_gen",
+    "category_name": "🎬 动画与视频生成",
+    "title": "鹈鹕进化到宇宙",
+    "summary": "灰测展示从单细胞鹈鹕到宇宙本质的进化动画。",
+    "title_en": "Pelican Evolution: From Cell to Cosmos",
+    "summary_en": "Gray-test demo visualizes a pelican evolving from a single cell to the essence of the universe.",
+    "prompt": "未公开",
+    "tech_stack": [],
+    "demo_url": "",
+    "verification": "灰度路由/传闻",
+    "preview_webp": "assets/previews/2133025485601026403.webp",
+    "video_url": "",
+    "duration_sec": 30,
+    "work_time": "",
+    "cost_usd": "",
+    "highlights": [],
+    "created_at": "2026-12-16",
+    "prompt_source": ""
+  },
+  {
     "id": "2128582200060957037",
     "tweet_url": "https://x.com/Flinzu/status/2128582200060957037",
     "author": "@Flinzu",
