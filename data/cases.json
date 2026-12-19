@@ -1,5 +1,30 @@
 [
   {
+    "id": "2133602165885190614",
+    "tweet_url": "https://x.com/TheDigitalRep/status/2133602165885190614",
+    "author": "@TheDigitalRep",
+    "category": "game_physics",
+    "category_name": "🎮 网页小游戏与物理模拟",
+    "title": "单文件GTA克隆",
+    "summary": "Fable 5.5 一击生成单文件 GTA 克隆，约30分钟完成，效果亮眼。",
+    "title_en": "One-Shot Single-File GTA Clone",
+    "summary_en": "Fable 5.5 built a GTA clone in one shot as a single HTML file, taking about 30 minutes.",
+    "prompt": "create a GTA game clone | Single HTML file | One shot",
+    "tech_stack": [
+      "HTML5"
+    ],
+    "demo_url": "",
+    "verification": "实测验证",
+    "preview_webp": "assets/previews/2133602165885190614.webp",
+    "video_url": "",
+    "duration_sec": 112.5,
+    "work_time": "",
+    "cost_usd": "",
+    "highlights": [],
+    "created_at": "2026-12-17",
+    "prompt_source": "main"
+  },
+  {
     "id": "2133025485601026403",
     "tweet_url": "https://x.com/aura_uniiiii/status/2133025485601026403",
     "author": "@aura_uniiiii",
