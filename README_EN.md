@@ -13,6 +13,7 @@ An index of single-prompt animation, 3D and interactive tests of **Claude Fable 
 
 | Preview | Part | Title | Author | Time | Cost | Length | Date | Post |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+|  | — | Fable 5.5 Game Generation Test | @BADPANDER | — | — | — | 2026-12-19 | [Link](https://x.com/BADPANDER/status/2134156512260182098) |
 | <img src="assets/previews/2133602165885190614.webp" width="160" /> | — | One-Shot Single-File GTA Clone | @TheDigitalRep | — | — | 112.5s | 2026-12-17 | [Link](https://x.com/TheDigitalRep/status/2133602165885190614) |
 | <img src="assets/previews/2133025485601026403.webp" width="160" /> | — | Pelican Evolution: From Cell to Cosmos | @aura_uniiiii | — | — | 30s | 2026-12-16 | [Link](https://x.com/aura_uniiiii/status/2133025485601026403) |
 | <img src="assets/previews/2128582200060957037.webp" width="160" /> | — | Rooster Desert Farm Runner Showdown | @Flinzu | — | — | 20s | 2026-12-03 | [Link](https://x.com/Flinzu/status/2128582200060957037) |
@@ -200,6 +201,7 @@ An index of single-prompt animation, 3D and interactive tests of **Claude Fable 
 
 | Preview | Case & Summary | Stack & Status | Prompt / Links |
 | :--- | :--- | :--- | :--- |
+| No preview | **Fable 5.5 Game Generation Test**<br/>Author used Claude Fable 5.5 for most game work, but found ASTRA6.3's 3D models underwhelming.<br/>*By @BADPANDER (2026-12-19)* | 🏷️ 实测验证 | [🔗 Original post](https://x.com/BADPANDER/status/2134156512260182098)<br/><details><summary>View Prompt</summary><pre>未公开</pre></details> |
 | <img src="assets/previews/2133602165885190614.webp" width="220" /> | **One-Shot Single-File GTA Clone**<br/>Fable 5.5 built a GTA clone in one shot as a single HTML file, taking about 30 minutes.<br/>*By @TheDigitalRep (2026-12-17)* | `HTML5`<br/>🏷️ 实测验证 | [🔗 Original post](https://x.com/TheDigitalRep/status/2133602165885190614)<br/><details><summary>View Prompt</summary><pre>create a GTA game clone ¦ Single HTML file ¦ One shot</pre></details> |
 | <img src="assets/previews/2128582200060957037.webp" width="220" /> | **Rooster Desert Farm Runner Showdown**<br/>Same prompt, two 3D rooster desert-farm obstacle runs; Fable 5.5 adds richer sunset colors and feathers on crash.<br/>*By @Flinzu (2026-12-03)* | 🏷️ 实测验证 | [🔗 Original post](https://x.com/Flinzu/status/2128582200060957037)<br/><details><summary>View Prompt</summary><pre>a rooster sprints through a desert farm, jumps over hay bales and logs, then crashes into a stack of crates at the end.</pre></details> |
 | <img src="assets/previews/2126394955593912551.webp" width="220" /> | **32,222 Dominoes by Fable 5.5**<br/>Fable 5.5 generated 32,222 dominoes that ran for over an hour, producing a highly satisfying visual result.<br/>*By @itssotsot (2026-11-27)* | 🏷️ 实测验证 | [🔗 Original post](https://x.com/itssotsot/status/2126394955593912551)<br/><details><summary>View Prompt</summary><pre>未公开</pre></details> |

@@ -1,5 +1,28 @@
 [
   {
+    "id": "2134156512260182098",
+    "tweet_url": "https://x.com/BADPANDER/status/2134156512260182098",
+    "author": "@BADPANDER",
+    "category": "game_physics",
+    "category_name": "🎮 网页小游戏与物理模拟",
+    "title": "Fable 5.5 游戏生成实测",
+    "summary": "作者用 Fable 5.5 完成游戏其余部分，认为 ASTRA6.3 的 3D 模型效果一般。",
+    "title_en": "Fable 5.5 Game Generation Test",
+    "summary_en": "Author used Claude Fable 5.5 for most game work, but found ASTRA6.3's 3D models underwhelming.",
+    "prompt": "未公开",
+    "tech_stack": [],
+    "demo_url": "",
+    "verification": "实测验证",
+    "preview_webp": "",
+    "video_url": "",
+    "duration_sec": null,
+    "work_time": "",
+    "cost_usd": "",
+    "highlights": [],
+    "created_at": "2026-12-19",
+    "prompt_source": ""
+  },
+  {
     "id": "2133602165885190614",
     "tweet_url": "https://x.com/TheDigitalRep/status/2133602165885190614",
     "author": "@TheDigitalRep",
