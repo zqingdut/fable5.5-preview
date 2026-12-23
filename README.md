@@ -13,6 +13,8 @@
 
 | 预览 | Part | 标题 | 作者 | 耗时 | 成本 | 时长 | 日期 | 原帖 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| <img src="assets/previews/2135060272112914777.webp" width="160" /> | — | 猴子动作追踪分析系统 | @sas1kkk | — | — | 15.58s | 2026-12-21 | [链接](https://x.com/sas1kkk/status/2135060272112914777) |
+| <img src="assets/previews/2135136186200907785.webp" width="160" /> | — | 泰坦尼克模拟四场景对比 | @sas1kkk | — | — | 40.733s | 2026-12-21 | [链接](https://x.com/sas1kkk/status/2135136186200907785) |
 |  | — | Fable 5.5 游戏生成实测 | @BADPANDER | — | — | — | 2026-12-19 | [链接](https://x.com/BADPANDER/status/2134156512260182098) |
 | <img src="assets/previews/2133602165885190614.webp" width="160" /> | — | 单文件GTA克隆 | @TheDigitalRep | — | — | 112.5s | 2026-12-17 | [链接](https://x.com/TheDigitalRep/status/2133602165885190614) |
 | <img src="assets/previews/2133025485601026403.webp" width="160" /> | — | 鹈鹕进化到宇宙 | @aura_uniiiii | — | — | 30s | 2026-12-16 | [链接](https://x.com/aura_uniiiii/status/2133025485601026403) |
@@ -190,6 +192,7 @@
 
 | 预览 | 案例名称与摘要 | 技术栈 & 状态 | 原始 Prompt / 链接 |
 | :--- | :--- | :--- | :--- |
+| <img src="assets/previews/2135060272112914777.webp" width="220" /> | **猴子动作追踪分析系统**<br/>用视频动作追踪与生物力学可视化预测猴子下一步动作。<br/>*By @sas1kkk (2026-12-21)* | 🏷️ 实测验证 | [🔗 原推文](https://x.com/sas1kkk/status/2135060272112914777)<br/><details><summary>查看 Prompt</summary><pre>未公开</pre></details> |
 | 暂无预览 | **JavaScript 打造的 Fable 作品**<br/>作者称用 JavaScript 做出 Fable 5.5 作品，随后更正为 5.2，细节未公开<br/>*By @LexnLin (2026-11-12)* | `JavaScript`<br/>🏷️ 灰度路由/传闻 | [🔗 原推文](https://x.com/LexnLin/status/2120686766571040950)<br/><details><summary>查看 Prompt</summary><pre>未公开</pre></details> |
 | <img src="assets/previews/2120821188825878774.webp" width="220" /> | **一键走进户型图**<br/>上传别墅平面图即可第一人称漫游，角落小地图实时定位，效果逼真。<br/>*By @morbianai (2026-11-12)* | 🏷️ 实测验证 | [🔗 原推文](https://x.com/morbianai/status/2120821188825878774)<br/><details><summary>查看 Prompt</summary><pre>未公开</pre></details> |
 | <img src="assets/previews/2116945827738665060.webp" width="220" /> | **交互式3D古帆船**<br/>零样本生成可交互3D历史帆船，场景逼真生动。<br/>*By @abhinavflac (2026-11-01)* | 🏷️ 实测验证 | [🔗 原推文](https://x.com/abhinavflac/status/2116945827738665060)<br/><details><summary>查看 Prompt</summary><pre>未公开</pre></details> |
@@ -201,6 +204,7 @@
 
 | 预览 | 案例名称与摘要 | 技术栈 & 状态 | 原始 Prompt / 链接 |
 | :--- | :--- | :--- | :--- |
+| <img src="assets/previews/2135136186200907785.webp" width="220" /> | **泰坦尼克模拟四场景对比**<br/>Fable 5.5 对比四种泰坦尼克规避场景，反向转向仍碰撞。<br/>*By @sas1kkk (2026-12-21)* | 🏷️ 实测验证 | [🔗 原推文](https://x.com/sas1kkk/status/2135136186200907785)<br/><details><summary>查看 Prompt</summary><pre>未公开</pre></details> |
 | 暂无预览 | **Fable 5.5 游戏生成实测**<br/>作者用 Fable 5.5 完成游戏其余部分，认为 ASTRA6.3 的 3D 模型效果一般。<br/>*By @BADPANDER (2026-12-19)* | 🏷️ 实测验证 | [🔗 原推文](https://x.com/BADPANDER/status/2134156512260182098)<br/><details><summary>查看 Prompt</summary><pre>未公开</pre></details> |
 | <img src="assets/previews/2133602165885190614.webp" width="220" /> | **单文件GTA克隆**<br/>Fable 5.5 一击生成单文件 GTA 克隆，约30分钟完成，效果亮眼。<br/>*By @TheDigitalRep (2026-12-17)* | `HTML5`<br/>🏷️ 实测验证 | [🔗 原推文](https://x.com/TheDigitalRep/status/2133602165885190614)<br/><details><summary>查看 Prompt</summary><pre>create a GTA game clone ¦ Single HTML file ¦ One shot</pre></details> |
 | <img src="assets/previews/2128582200060957037.webp" width="220" /> | **公鸡沙漠农场跑酷**<br/>同一 Prompt 生成两种 3D 沙漠农场跑酷场景，Fable 5.5 色彩更浓、羽毛飞散更完整。<br/>*By @Flinzu (2026-12-03)* | 🏷️ 实测验证 | [🔗 原推文](https://x.com/Flinzu/status/2128582200060957037)<br/><details><summary>查看 Prompt</summary><pre>a rooster sprints through a desert farm, jumps over hay bales and logs, then crashes into a stack of crates at the end.</pre></details> |
